@@ -69,4 +69,94 @@ Now it is time to give them something to listen to.
 
 ---
 
+## 2. Anthony Trucks: "Speaker Reel Experience" (3 variations)
+
+- **Advertiser:** Anthony Trucks (Speaker Reel Experience)
+- **Placement:** Meta, 3 copy variations of the same offer
+- **Offer:** done-for-you speaker reel: story prep sessions, podcast interview in his studio, live stage talk, edited reel
+- **Event:** Concord & Walnut Creek, CA · January 11, 2027 · limited spots
+- **Button:** Learn More
+- **Visual:** not saved yet
+- **Saved:** 2026-12-11
+- **Why it's here:** a model for selling a full **content day**, not just a podcast session (see Vine notes below)
+
+### Variation A: "People won't book a great speaker they can't see."
+
+```
+People won't book a great speaker they can't see.
+
+If you want to get booked like a world-class speaker, you have to give people a reason to believe you are one. You don't need a thousand stages, a bestselling book or a million followers. You need to show your value in a way that makes an event planner excited to put you in front of their audience.
+
+A highlight video of you on stage isn't enough. You need a speaker reel built to get you booked, both in what people see and in what you say.
+
+In the Speaker Reel Experience, Anthony Trucks and his team will:
+→ Uncover your story and shape your narrative
+→ Film you in Anthony's podcast studio
+→ Capture you live on stage in front of a real audience
+→ Turn it all into a professionally produced, emotionally compelling reel you'll be proud to send to event planners, bureaus and clients
+
+No existing footage needed. We build it from scratch, whether you're established or just getting started.
+
+📍 Concord & Walnut Creek, CA · January 11, 2027 · Limited spots
+```
+
+### Variation B: "Don't miss out on high-paying speaking gigs..."
+
+The pasted copy ran straight into Variation C partway through the last sentence, so the ending below is cut off as received.
+
+```
+Don't miss out on high-paying speaking gigs because you don't have a quality speaker reel.
+
+Event planners decide before they ever talk to you. They're judging your story, your message, your stage presence and your credibility from your video. If your reel doesn't show those things, you can miss out on opportunities you never knew existed.
+
+That's why Anthony Trucks created the Speaker Reel Experience. We take you from concept to finished reel:
+
+✅ Before you arrive: two sessions with Anthony to develop your story and dial in your message
+✅ Filming day: a podcast interview in Anthony's studio, then a 15-minute talk to a live audience on a stage with a 26x9 LED screen
+✅ We capture B-roll before and after, plus two audience testimonials
+✅ Our team edits and delivers your finished reel
+
+📍 Concord & Walnut Creek, CA · January 11, 2027
+
+If you're serious about getting booked and paid as a speaker, this is one of the most important [cut off]
+```
+
+### Variation C: "Bring your story. Leave with a speaker reel."
+
+```
+Bring your story. Leave with a speaker reel.
+
+No figuring out what to say. No chasing videographers. No hunting for a stage to film on. No months of back-and-forth with editors who don't understand the speaking industry.
+
+The Speaker Reel Experience handles all of it:
+
+🎙️ Two prep sessions with Anthony Trucks to shape your story and structure your reel
+🎬 A 20-minute podcast interview in Anthony's studio in Concord, CA
+🎤 A 15-minute talk to a live audience on a stage with a 26x9 LED screen in Walnut Creek, CA
+📹 HD stage footage, B-roll and two audience testimonials
+✂️ A professionally edited speaker reel, with up to three rounds of revisions
+
+You'll be working with a team that knows what it takes to get booked and paid on stage, because it's what Anthony does every week.
+
+📍 Concord & Walnut Creek, CA · January 11, 2027
+Spots are limited. Tap Learn More for the details.
+```
+
+**Quick notes (to discuss later):**
+- Sells an **outcome** (getting booked and paid), not studio time. The studio is just one step.
+- Each variation tests a different hook: belief ("can't see"), loss ("don't miss out"), ease ("bring your story, leave with...").
+- Packaged as a named experience with a process: prep → filming day → edit.
+- Specifics build trust: 20-min interview, 15-min talk, 26x9 LED screen, 2 testimonials, 3 revision rounds.
+- Scarcity: a fixed date and limited spots.
+- "No existing footage needed... established or just getting started" widens who it's for.
+
+---
+
+# Vine Studio 158: offers to market
+
+- **Podcast sessions:** hourly, production package, 4-episode bundle, membership (on the website).
+- **Content days (new, not yet on the website):** a coach or expert books the whole studio for a day and leaves with several formats of video assets. Ad #2 is the closest model for this.
+
+---
+
 <!-- Next ad goes here -->
